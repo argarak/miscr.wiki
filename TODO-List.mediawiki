@@ -1,3 +1,7 @@
+==Done==
+
+* X and Y parameters work correctly, with millimetre compensation!
+
 ==Feature List==
 
 {| class="wikitable"
@@ -12,7 +16,7 @@
 |-
 ! scope="row" | X Parameter
 | ''Partially''
-| Relative movement is implemented, yet absolute positioning and correct millimetre calibration is not<ref name="main">In version 0.1, one X or Y value translates to one PWM pulse sent to the motor</ref>.
+| Relative movement is implemented, yet absolute positioning <del>and correct millimetre calibration</del> is not<ref name="main">In version 0.1, one X or Y value translates to one PWM pulse sent to the motor</ref>.
 |-
 ! scope="row" | Y Parameter
 | ''Partially''
