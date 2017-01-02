@@ -1,0 +1,124 @@
+==Feature List==
+
+{| class="wikitable"
+|-
+! scope="col" | Feature
+! scope="col" | Is Implemented?
+! scope="col" | Notes
+|-
+! scope="row" | Move Command: G0, G1
+| No
+| X and Y parameters are partially implemented, yet they are not yet used with the move command.
+|-
+! scope="row" | X Parameter
+| ''Partially''
+| Relative movement is implemented, yet absolute positioning and correct millimetre calibration is not<ref name="main">In version 0.1, one X or Y value translates to one PWM pulse sent to the motor</ref>.
+|-
+! scope="row" | Y Parameter
+| ''Partially''
+| See above
+|-
+! scope="row" | LCD Screen Support
+| No (in progress)
+| Set milestone: v0.11
+|- 
+! scope="row" | Command stack (buffering)
+| No (in progress)
+| This allows multiple commands to be issues without interruption, may be limited to the Arduino Mega's memory. Set milestone: v0.11
+|-
+! scope="row" | SD Card Support
+| No
+|-
+! scope="row" | Arc Movement: G2, G3
+| Probably will not be implemented
+|-
+! scope="row" | Dwell: G4
+| No
+| Easy to implement. Set milestone: v0.11
+|-
+! scope="row" | Set units to Inches: G20
+| Never
+| <code>miscr</code> aims to be millimetre only.
+|-
+! scope="row" | Set units to Millimetres: G21
+| No
+| Set milestone: v0.11
+|-
+! scope="row" | Move to origin: G28
+| No
+|-
+! scope="row" | Set to Absolute Positioning: G90
+| No
+| Difficult to implement without any print bed, may be implemented later.
+|-
+! scope="row" | Set to Relative Positioning: G91
+| No
+| Relative positioning is not fully complete, and is not set by this parameter. If no parameter is issued, the firmware should by default switch to relative positioning. This will likely be more important when absolute positioning has been implemented.
+|-
+! scope="row" | Set Position: G92
+| No
+|-
+! scope="row" | Stop: M0, M1
+| No
+|-
+! scope="row" | Disable/Enable all stepper motors: M17/M18
+| No
+|-
+! scope="row" | List SD card: M20
+| No
+|-
+! scope="row" | Initialise SD card: M21
+| No
+|-
+! scope="row" | Release SD card: M22
+| No
+|-
+! scope="row" | Select SD file: M23
+| No
+|-
+! scope="row" | Start/resume SD print: M24
+| No
+|-
+! scope="row" | Pause SD print: M25
+| No
+|-
+! scope="row" | Display message: M70/M117
+| No
+| Easy to implement
+|-
+! scope="row" | Play a tone or song: M72
+| No
+| May implement if buzzer/speaker is attached
+|- 
+! scope="row" | Fan On/Fan Off: M106/M107
+| No
+|-
+! scope="row" | Get Current Position: M114
+| No
+| Create a global class to keep track of the current position and update it every time the stepper moves 1mm.
+|-
+! scope="row" | Get Firmware Version and Capabilities: M115
+| No
+|-
+! scope="row" | Play beep sound: M300
+| No
+|-
+|}
+
+If it's not implemented, it is planned to, in a later version (unless it is specified that it will never be implemented).
+
+==Notes==
+
+<references/>
+
+==General TODOs==
+
+* Clean up the terrible debug messages
+* Write more internal documentation
+* Inactivity shutdown timer
+* Proper replies from firmware, [http://reprap.org/wiki/G-code#Replies_from_the_RepRap_machine_to_the_host_computer, see here].
+
+==Possible Additions==
+
+* Case lights
+* Internet capability
