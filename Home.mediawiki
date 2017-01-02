@@ -1,0 +1,11 @@
+Welcome to the <code>miscr</code> wiki!
+
+(stands for "Microcontroller Interfaced Stepper Control for Ramps")
+
+This wiki will document the current progress of <code>miscr</code>, which is not ''much'', but it's not actually meant to replace Merlin or Teacup, is it? It's just an experiment with my hardware, it will most certainly not work on yours without some modification. This "firmware", or experiment in the making, is nothing more than a '''experiment''', and is not made for professional use.
+
+This software is provided "As is", without warranty of any kind!
+
+But I digress, here is the main page which will document the progress of <code>miscr</code>:
+
+[[TODO List]]
