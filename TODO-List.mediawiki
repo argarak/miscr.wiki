@@ -11,7 +11,7 @@
 ! scope="col" | Notes
 |-
 ! scope="row" | Move Command: G0, G1
-| No
+| Yes<ref name="move">In version 0.11, G0 and G1 perform the same function</ref>
 | X and Y parameters are partially implemented, yet they are not yet used with the move command.
 |-
 ! scope="row" | X Parameter
@@ -98,7 +98,7 @@
 | No
 |-
 ! scope="row" | Get Current Position: M114
-| No
+| In progress
 | Create a global class to keep track of the current position and update it every time the stepper moves 1mm.
 |-
 ! scope="row" | Get Firmware Version and Capabilities: M115
@@ -117,10 +117,10 @@ If it's not implemented, it is planned to, in a later version (unless it is spec
 
 ==General TODOs==
 
-* Clean up the terrible debug messages
+* <del>Clean up the terrible debug messages</del>
 * Write more internal documentation
 * Inactivity shutdown timer
-* Proper replies from firmware, [http://reprap.org/wiki/G-code#Replies_from_the_RepRap_machine_to_the_host_computer, see here].
+* <del>Proper replies from firmware, [http://reprap.org/wiki/G-code#Replies_from_the_RepRap_machine_to_the_host_computer, see here].</del>
 
 ==Possible Additions==
 
