@@ -117,6 +117,7 @@ If it's not implemented, it is planned to, in a later version (unless it is spec
 * Write more internal documentation
 * Inactivity shutdown timer
 * <del>Proper replies from firmware, [http://reprap.org/wiki/G-code#Replies_from_the_RepRap_machine_to_the_host_computer, see here].</del>
+* Use ''actual'' PWM to control steppers to make them exponentially faster and allow for more time for other tasks (e.g. running an LCD)
 
 ==Possible Additions==
 
