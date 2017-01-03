@@ -1,3 +1,7 @@
+==Done==
+
+* X and Y parameters work correctly, with millimetre compensation!
+
 ==Feature List==
 
 {| class="wikitable"
@@ -45,8 +49,7 @@
 | Set milestone: v0.11
 |-
 ! scope="row" | Move to origin: G28
-| ''Partially''
-| Only works for all axes. No origin calibration added since I don't have an entire machine built yet.
+| Yes<ref name="origin">Full support for only X and Y parameters, since Z parameters have not been implemented yet (as of v0.11)</ref>
 |-
 ! scope="row" | Set to Absolute Positioning: G90
 | No
@@ -95,11 +98,11 @@
 | No
 |-
 ! scope="row" | Get Current Position: M114
-| In progress
-| Create a global class to keep track of the current position and update it every time the stepper moves 1mm.
+| Yes
+| <del>Create a global class to keep track of the current position and update it every time the stepper moves 1mm.</del>
 |-
 ! scope="row" | Get Firmware Version and Capabilities: M115
-| Yes
+| No
 |-
 ! scope="row" | Play beep sound: M300
 | No
@@ -108,7 +111,7 @@
 
 If it's not implemented, it is planned to, in a later version (unless it is specified that it will never be implemented).
 
-==Notes==
+==Additional Notes==
 
 <references/>
 
