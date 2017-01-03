@@ -23,8 +23,8 @@
 | See above
 |-
 ! scope="row" | LCD Screen Support
-| No (in progress)
-| Set milestone: v0.11
+| ''Partially''
+| Set milestone: v0.11. Still needs to print relevant information.
 |- 
 ! scope="row" | Command stack (buffering)
 | No (in progress)
