@@ -12,7 +12,7 @@
 |-
 ! scope="row" | Move Command: G0, G1
 | Yes<ref name="move">In version 0.11, G0 and G1 perform the same function</ref>
-| X and Y parameters are partially implemented, yet they are not yet used with the move command.
+| <del>X and Y parameters are partially implemented, yet they are not yet used with the move command.</del>
 |-
 ! scope="row" | X Parameter
 | ''Partially''
