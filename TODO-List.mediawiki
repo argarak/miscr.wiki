@@ -28,7 +28,7 @@
 |- 
 ! scope="row" | Command stack (buffering)
 | No (in progress)
-| This allows multiple commands to be issues without interruption, may be limited to the Arduino Mega's memory. Set milestone: v0.11
+| This allows multiple commands to be issued without interruption, may be limited to the Arduino Mega's memory. Set milestone: v0.11
 |-
 ! scope="row" | SD Card Support
 | No
