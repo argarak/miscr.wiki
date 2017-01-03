@@ -9,3 +9,5 @@ This software is provided "As is", without warranty of any kind!
 But I digress, here is the main page which will document the progress of <code>miscr</code>:
 
 [[TODO List]]
+
+If you are interested in this "firmware", testing and issue reporting is highly appreciated!
