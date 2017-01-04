@@ -18,6 +18,10 @@
 | ''Partially''
 | See above
 |-
+! scope="row" | F Parameter
+| No (in progress)
+| This is the feedrate or speed at which the motors will run.
+|-
 ! scope="row" | LCD Screen Support
 | ''Partially''
 | Set milestone: v0.11. Still needs to print relevant information.
