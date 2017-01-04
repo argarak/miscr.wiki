@@ -83,8 +83,8 @@
 | No
 |-
 ! scope="row" | Display message: M70/M117
-| No
-| Easy to implement
+| ''Partially''
+| Easy to implement. Does not yet go back to it's default status display.
 |-
 ! scope="row" | Play a tone or song: M72
 | No
