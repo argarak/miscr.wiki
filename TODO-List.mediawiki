@@ -123,3 +123,4 @@ If it's not implemented, it is planned to, in a later version (unless it is spec
 
 * Case lights
 * Internet capability
+* ATX power supply control
