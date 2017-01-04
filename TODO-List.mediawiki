@@ -95,7 +95,7 @@
 | May implement if buzzer/speaker is attached
 |- 
 ! scope="row" | Fan On/Fan Off: M106/M107
-| No
+| Yes
 |-
 ! scope="row" | Get Current Position: M114
 | Yes
