@@ -98,7 +98,7 @@
 | <del>Create a global class to keep track of the current position and update it every time the stepper moves 1mm.</del>
 |-
 ! scope="row" | Get Firmware Version and Capabilities: M115
-| No
+| Yes
 |-
 ! scope="row" | Play beep sound: M300
 | No
