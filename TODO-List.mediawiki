@@ -37,7 +37,7 @@
 | Probably will not be implemented
 |-
 ! scope="row" | Dwell: G4
-| No
+| Yes
 | Easy to implement. Set milestone: v0.11
 |-
 ! scope="row" | Set units to Inches: G20
