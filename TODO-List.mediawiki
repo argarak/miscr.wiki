@@ -123,6 +123,7 @@ If it's not implemented, it is planned to, in a later version (unless it is spec
 * <del>Proper replies from firmware, [http://reprap.org/wiki/G-code#Replies_from_the_RepRap_machine_to_the_host_computer, see here].</del>
 * <del>Use ''actual'' PWM to control steppers to make them exponentially faster and allow for more time for other tasks (e.g. running an LCD)</del> ''Not possible since most regular digital MEGA pins are not capable of PWM directly from the hardware, so what I did instead, is decrease the delay from 1000 microseconds to (by default) 500 microseconds, effectively increasing the speed of the motors by a factor of 2.
 * Add Z axis support
+* Create configuration file
 
 ==Possible Additions==
 
