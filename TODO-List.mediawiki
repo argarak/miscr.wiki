@@ -60,7 +60,7 @@
 | Relative positioning is not fully complete, and is not set by this parameter. If no parameter is issued, the firmware should by default switch to relative positioning. This will likely be more important when absolute positioning has been implemented.
 |-
 ! scope="row" | Set Position: G92
-| No
+| Yes
 |-
 ! scope="row" | Stop: M0, M1
 | No
