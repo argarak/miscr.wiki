@@ -1,2 +1,3 @@
 * `X40` is a full 360 degree turn 
 * It is true that you can break miscr v0.11 if you enter a X/Y value equal to -10,000, so don't do that
+* Please keep to the standards if you are inserting G-Code into miscr e.g. for the G0 command the correct usage is X, Y, Z parameters first and then feedrate. Please do not enter feedrate first as this will most likely cause errors with my current setup. It's not amazing, and it cannot detect every parameter thrown at it, in every configuration!
