@@ -11,15 +11,15 @@
 | <del>X and Y parameters are partially implemented, yet they are not yet used with the move command.</del>
 |-
 ! scope="row" | X Parameter
-| ''Partially''
-| Relative movement is implemented, yet absolute positioning <del>and correct millimetre calibration</del> is not<ref name="main">In version 0.1, one X or Y value translates to one PWM pulse sent to the motor</ref>.
+| Yes
+| Relative movement is implemented, <del>yet absolute positioning and correct millimetre calibration is not</del><ref name="main">In version 0.1, one X or Y value translates to one PWM pulse sent to the motor</ref>.
 |-
 ! scope="row" | Y Parameter
-| ''Partially''
+| Yes
 | See above
 |-
 ! scope="row" | Z Parameter
-| ''Partially''
+| Yes
 | See above
 |-
 ! scope="row" | F Parameter
@@ -49,19 +49,19 @@
 | <code>miscr</code> aims to be millimetre only.
 |-
 ! scope="row" | Set units to Millimetres: G21
-| No
-| Set milestone: v0.11
+| Not needed
+| Set milestone: v0.11. Not needed since using inches is not an option. It would be fairly simple to implement and I will do it if I get requests to do so, but it's not necessary, just use millimetres!
 |-
 ! scope="row" | Move to origin: G28
 | Yes<ref name="origin"><del>Full support for only X and Y parameters, since Z parameters have not been implemented yet (as of v0.11)</del></ref>
 |-
 ! scope="row" | Set to Absolute Positioning: G90
-| No
-| Difficult to implement without any print bed, may be implemented later.
+| Yes
+| <del>Difficult to implement without any print bed, may be implemented later.</del>
 |-
 ! scope="row" | Set to Relative Positioning: G91
-| No
-| Relative positioning is not fully complete, and is not set by this parameter. If no parameter is issued, the firmware should by default switch to relative positioning. This will likely be more important when absolute positioning has been implemented.
+| Yes
+| <del>Relative positioning is not fully complete, and is not set by this parameter.</del> If no positioning command is issued, the firmware should by default switch to relative positioning. <del>This will likely be more important when absolute positioning has been implemented.</del>
 |-
 ! scope="row" | Set Position: G92
 | Yes
